@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/processed/
+outputs/*.png
+.env
+
+*.tmp
+
+# helyi Claude Code jegyzetek
+CLAUDE.md
