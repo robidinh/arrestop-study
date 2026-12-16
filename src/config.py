@@ -8,7 +8,7 @@ OUTPUTS = ROOT / "outputs"
 BASELINE_XLSX = REFERENCE / "arfigyelo_20250313_napi_termekadatok.xlsx"
 
 # A megszűnés napja (kihirdetés utáni 8. nap), pl. "2026-12-04"
-CAP_END_DATE = None
+CAP_END_DATE = "2026-12-08"
 ANNOUNCEMENT_DATE = "2026-10-19"
 
 # Ezeknél a drogériás lista (15%) érvényes, a többinél az élelmiszeres (10%)

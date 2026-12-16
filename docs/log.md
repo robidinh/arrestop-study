@@ -6,8 +6,8 @@
 | 2026-10-28 | Benyújtják a T/937. törvényjavaslatot (2005. évi CLXIV. tv. módosítása) | economx.hu |
 | 2026-11-24 | Az Országgyűlés elfogadja: 135 igen / 49 nem / 6 tartózkodás, a kihirdetést követő 8. napon lép hatályba | mfor.hu |
 | 2026-11-24 | A Közlöny 177–179. számában még nincs kihirdetve | magyarkozlony.hu |
-| ____ | Kihirdetés a Magyar Közlönyben (__. szám) | magyarkozlony.hu |
-| ____ | Az árrésstop megszűnik (T), beírni a `src/config.py`-ba is | |
+| 2026-11-30 | Kihirdetés a Magyar Közlönyben | 444.hu (via Portfolio) |
+| 2026-12-08 | Az árrésstop megszűnik (T), beírva a `src/config.py`-ba | bankmonitor.hu |
 
 ## Jegyzetek
 
